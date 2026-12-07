@@ -17,3 +17,31 @@ __pycache__/
 # Build artifacts
 build/
 dist/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Local databases
+data/
+data_test/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary verification scripts
+verify_memory_*.py
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Streamlit
+.streamlit/secrets.toml

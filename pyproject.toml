@@ -7,7 +7,10 @@ name = "jarvis-ai-assistant"
 version = "0.1.0"
 description = "JARVIS - Personal AI Assistant"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "streamlit>=1.68.0",
+    "ollama",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]
